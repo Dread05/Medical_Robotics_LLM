@@ -1,0 +1,147 @@
+
+{
+  "knowledge_base": "Basic Surgical Instruments",
+  "version": "1.0",
+  "instruments": [
+    {
+      "name": "Surgical Needle Holder",
+      "category": "Needle Holding",
+      "function": "Holds a surgical needle during suturing.",
+      "characteristics": "Has short, strong jaws designed to grip a needle securely.",
+      "alternative_names": ["Needle Driver", "Mayo-Hegar Needle Holder"]
+    },
+    {
+      "name": "Tissue Forceps",
+      "category": "Grasping",
+      "function": "Grasps and holds tissue during surgical procedures.",
+      "characteristics": "Usually has two opposing tips. Some types have teeth while others have smooth or serrated tips.",
+      "alternative_names": ["Surgical Forceps"]
+    },
+    {
+      "name": "Scalpel",
+      "category": "Cutting",
+      "function": "Makes incisions and cuts tissue.",
+      "characteristics": "Consists of a handle and a sharp, replaceable or fixed blade.",
+      "alternative_names": ["Surgical Knife"]
+    },
+    {
+      "name": "Mayo Scissors",
+      "category": "Cutting",
+      "function": "Cuts relatively tough tissue and surgical materials.",
+      "characteristics": "Has comparatively strong, sturdy blades. Available in straight and curved versions.",
+      "alternative_names": []
+    },
+    {
+      "name": "Metzenbaum Scissors",
+      "category": "Cutting",
+      "function": "Dissects and cuts delicate soft tissue.",
+      "characteristics": "Has relatively long handles and slender blades.",
+      "alternative_names": ["Metz Scissors"]
+    },
+    {
+      "name": "Hemostat",
+      "category": "Clamping",
+      "function": "Clamps blood vessels or other structures.",
+      "characteristics": "Usually has ring handles, a ratchet lock and serrated jaws.",
+      "alternative_names": ["Hemostatic Forceps"]
+    },
+    {
+      "name": "Kelly Forceps",
+      "category": "Clamping",
+      "function": "Clamps blood vessels and tissue.",
+      "characteristics": "Has serrations on approximately the distal half of the jaws.",
+      "alternative_names": ["Kelly Hemostat"]
+    },
+    {
+      "name": "Crile Forceps",
+      "category": "Clamping",
+      "function": "Clamps blood vessels and tissue.",
+      "characteristics": "Typically has transverse serrations along the full length of the jaw.",
+      "alternative_names": ["Crile Hemostat"]
+    },
+    {
+      "name": "Kocher Forceps",
+      "category": "Clamping",
+      "function": "Grasps and clamps firm tissue.",
+      "characteristics": "Has toothed tips that provide a firm grip.",
+      "alternative_names": ["Ochsner Forceps"]
+    },
+    {
+      "name": "Allis Tissue Forceps",
+      "category": "Grasping",
+      "function": "Grasps and holds tissue securely.",
+      "characteristics": "Has interlocking teeth at the tips and can cause tissue trauma.",
+      "alternative_names": ["Allis Clamp"]
+    },
+    {
+      "name": "Babcock Forceps",
+      "category": "Grasping",
+      "function": "Grasps delicate tubular structures and soft tissue.",
+      "characteristics": "Has rounded, fenestrated jaws designed for a less traumatic grip.",
+      "alternative_names": ["Babcock Clamp"]
+    },
+    {
+      "name": "Towel Clamp",
+      "category": "Clamping",
+      "function": "Secures surgical drapes and towels.",
+      "characteristics": "Usually has pointed tips that hold material in place.",
+      "alternative_names": ["Backhaus Towel Clamp"]
+    },
+    {
+      "name": "Army-Navy Retractor",
+      "category": "Retraction",
+      "function": "Retracts superficial tissue to improve visibility.",
+      "characteristics": "A handheld, double-ended retractor with different-sized blades.",
+      "alternative_names": ["US Army Retractor"]
+    },
+    {
+      "name": "Richardson Retractor",
+      "category": "Retraction",
+      "function": "Retracts deeper tissue during surgery.",
+      "characteristics": "Has a broad, curved blade and a handle.",
+      "alternative_names": []
+    },
+    {
+      "name": "Deaver Retractor",
+      "category": "Retraction",
+      "function": "Retracts deep tissue and organs.",
+      "characteristics": "Has a long handle and a broad, curved blade.",
+      "alternative_names": []
+    },
+    {
+      "name": "Weitlaner Retractor",
+      "category": "Retraction",
+      "function": "Holds an incision open.",
+      "characteristics": "A self-retaining retractor with interlocking pronged blades.",
+      "alternative_names": []
+    },
+    {
+      "name": "Yankauer Suction Tip",
+      "category": "Suction",
+      "function": "Removes fluids from the surgical field.",
+      "characteristics": "Has a rigid, curved suction tip with an enlarged end.",
+      "alternative_names": ["Yankauer Suction"]
+    },
+    {
+      "name": "Poole Suction Tip",
+      "category": "Suction",
+      "function": "Removes larger amounts of fluid from surgical cavities.",
+      "characteristics": "Has an outer perforated sleeve surrounding an inner suction tube.",
+      "alternative_names": ["Poole Suction"]
+    },
+    {
+      "name": "Sponge Forceps",
+      "category": "Grasping",
+      "function": "Holds surgical sponges or gauze.",
+      "characteristics": "Has rounded or oval ring-shaped jaws.",
+      "alternative_names": ["Foerster Sponge Forceps"]
+    },
+    {
+      "name": "Adson Forceps",
+      "category": "Grasping",
+      "function": "Grasps tissue during delicate surgical work.",
+      "characteristics": "Has short, broad handles and fine tips, which may be toothed or non-toothed.",
+      "alternative_names": ["Adson Tissue Forceps"]
+    }
+  ]
+}

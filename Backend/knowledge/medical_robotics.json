@@ -1,0 +1,40 @@
+
+{
+  "knowledge": [
+    {
+      "name": "Surgical Robotic System",
+      "category": "Medical Robotics",
+      "function": "A robotic system designed to assist healthcare professionals during surgical procedures.",
+      "characteristics": "May include robotic arms, instruments, imaging systems and a surgeon-controlled interface.",
+      "alternative_names": ["Surgical Robot"]
+    },
+    {
+      "name": "Robotic Surgical Instrument",
+      "category": "Medical Robotics",
+      "function": "An instrument designed to perform surgical tasks through a robotic system.",
+      "characteristics": "May provide grasping, cutting, suturing or other instrument functions.",
+      "alternative_names": ["Robot-Assisted Surgical Instrument"]
+    },
+    {
+      "name": "Teleoperation",
+      "category": "Medical Robotics",
+      "function": "Allows an operator to control a robot remotely through an interface.",
+      "characteristics": "The operator provides commands while the robotic system executes corresponding movements.",
+      "alternative_names": ["Remote Robot Operation"]
+    },
+    {
+      "name": "Haptic Feedback",
+      "category": "Medical Robotics",
+      "function": "Provides touch-related feedback to an operator interacting with a system.",
+      "characteristics": "Can communicate information about forces or contact through tactile or force feedback.",
+      "alternative_names": ["Force Feedback", "Tactile Feedback"]
+    },
+    {
+      "name": "Surgical Navigation",
+      "category": "Medical Robotics",
+      "function": "Helps visualize and track the position of instruments or anatomical structures during a procedure.",
+      "characteristics": "May use imaging, tracking sensors and computer-based visualization.",
+      "alternative_names": ["Medical Navigation"]
+    }
+  ]
+}

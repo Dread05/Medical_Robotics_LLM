@@ -1,0 +1,40 @@
+
+{
+  "knowledge": [
+    {
+      "name": "Robotic Manipulator",
+      "category": "Robot Component",
+      "function": "A mechanical arm designed to move objects or perform tasks.",
+      "characteristics": "Usually consists of connected links and joints. Can have multiple degrees of freedom.",
+      "alternative_names": ["Robot Arm", "Mechanical Manipulator"]
+    },
+    {
+      "name": "Actuator",
+      "category": "Robot Component",
+      "function": "Converts energy into mechanical movement.",
+      "characteristics": "Can be electric, hydraulic or pneumatic.",
+      "alternative_names": ["Drive Mechanism"]
+    },
+    {
+      "name": "Sensor",
+      "category": "Robot Component",
+      "function": "Collects information about the robot or its surroundings.",
+      "characteristics": "Can measure position, distance, force, temperature or other physical properties.",
+      "alternative_names": ["Robotic Sensor"]
+    },
+    {
+      "name": "Degrees of Freedom",
+      "category": "Robotics Concept",
+      "function": "Describes the number of independent movements or coordinates a robot can perform.",
+      "characteristics": "Each independent movement contributes one degree of freedom.",
+      "alternative_names": ["DOF"]
+    },
+    {
+      "name": "Inverse Kinematics",
+      "category": "Robotics Concept",
+      "function": "Calculates the joint positions needed to place a robot end effector at a desired position and orientation.",
+      "characteristics": "Uses the robot's geometry and joint configuration.",
+      "alternative_names": ["IK"]
+    }
+  ]
+}
