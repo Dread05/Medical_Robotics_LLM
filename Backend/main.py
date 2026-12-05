@@ -1,25 +1,47 @@
-from fastapi import FastAPI, HTTPException
+import os
+import secrets
+
+from fastapi import FastAPI, HTTPException, Header, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from retrieval import client
 from agent import run_agent
 
+
 app = FastAPI(
     title="MedRob AI API",
     description="Educational AI assistant for robotics, medical knowledge and medical robotics.",
-    version="1.0.0"
+    version="1.1.0"
 )
 
-# Public frontend access. Credentials are disabled because this prototype
-# does not use cookie-based authentication.
+# Public frontend access. API-key authentication is handled separately
+# for the resource-intensive endpoints.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
     allow_credentials=False,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "X-API-Key"],
 )
+
+
+def verify_api_key(x_api_key: str | None = Header(default=None)):
+    expected_key = os.getenv("MEDROB_API_KEY")
+
+    # Fail closed: never leave /chat or /models unprotected if the
+    # environment variable was not configured.
+    if not expected_key:
+        raise HTTPException(
+            status_code=503,
+            detail="API authentication is not configured."
+        )
+
+    if not x_api_key or not secrets.compare_digest(x_api_key, expected_key):
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid or missing API key."
+        )
 
 
 class ChatRequest(BaseModel):
@@ -37,7 +59,7 @@ def health():
     return {"status": "healthy"}
 
 
-@app.get("/models")
+@app.get("/models", dependencies=[Depends(verify_api_key)])
 def get_models():
     try:
         response = client.models.list()
@@ -62,7 +84,7 @@ def get_models():
         )
 
 
-@app.post("/chat")
+@app.post("/chat", dependencies=[Depends(verify_api_key)])
 def chat(request: ChatRequest):
     message = request.message.strip()
 
