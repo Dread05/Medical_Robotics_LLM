@@ -204,7 +204,7 @@ export default function Home() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/models"
+        "/api/models"
       );
 
       if (!response.ok) {
@@ -278,7 +278,7 @@ export default function Home() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/chat",
+        "/api/chat",
         {
           method: "POST",
           headers: {
