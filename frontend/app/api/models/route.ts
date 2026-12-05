@@ -1,6 +1,3 @@
-
-export const dynamic = "force-dynamic";
-
 export async function GET() {
   const backendUrl = process.env.MEDROB_API_URL;
   const apiKey = process.env.MEDROB_API_KEY;
