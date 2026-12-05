@@ -78,6 +78,13 @@ export default function Home() {
   const [storageLoaded, setStorageLoaded] = useState(false);
   const chatAreaRef = useRef<HTMLDivElement>(null);
 
+  // Keep the desktop sidebar open, but start mobile users with the chat visible.
+  useEffect(() => {
+    if (window.matchMedia("(max-width: 600px)").matches) {
+      setSidebarOpen(false);
+    }
+  }, []);
+
   const activeConversation = conversations.find(
     (conversation) => conversation.id === activeId
   );
@@ -476,6 +483,15 @@ export default function Home() {
           </div>
 
         </aside>
+      )}
+
+      {sidebarOpen && (
+        <button
+          type="button"
+          className="sidebar-backdrop"
+          aria-label="Close navigation"
+          onClick={() => setSidebarOpen(false)}
+        />
       )}
 
       {/* MAIN PANEL */}
